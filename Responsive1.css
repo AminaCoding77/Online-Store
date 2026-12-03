@@ -1,0 +1,18 @@
+* {
+  box-sizing: border-box;
+}
+.container {
+  margin-top: 20px;
+  background-color: #f5f5f5;
+}
+
+.items {
+  width: 300px;
+  height: 100px;
+
+  padding: 20px;
+  background-color: #faf7b7;
+  border: 2px solid #faf7b7;
+  text-align: center;
+  margin: 10px;
+}
